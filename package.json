@@ -1,0 +1,20 @@
+{
+  "name": "geometry-library",
+  "version": "1.0.0",
+  "description": "geometry shapes library",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": ["geometry", "shapes"],
+  "author": "Saidov Magomed",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md"
+  ]
+}
